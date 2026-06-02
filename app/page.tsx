@@ -2,15 +2,15 @@
 
 import { useMemo, useState } from 'react';
 import { AnimatePresence, motion } from 'framer-motion';
-import Navbar from '../components/Navbar.js';
-import HeroPanel from '../components/HeroPanel.js';
-import WeatherSearch from '../components/WeatherSearch.js';
-import AIGuidance from '../components/AIGuidance.js';
-import EnvironmentDashboard from '../components/EnvironmentDashboard.js';
-import TravelSuggestions from '../components/TravelSuggestions.js';
-import VoiceSearch from '../components/VoiceSearch.js';
-import WeatherAtmosphere from '../components/WeatherAtmosphere.js';
-import Footer from '../components/Footer.js';
+import Navbar from '../components/Navbar';
+import HeroPanel from '../components/HeroPanel';
+import WeatherSearch from '../components/WeatherSearch';
+import AIGuidance from '../components/AIGuidance';
+import EnvironmentDashboard from '../components/EnvironmentDashboard';
+import TravelSuggestions from '../components/TravelSuggestions';
+import VoiceSearch from '../components/VoiceSearch';
+import WeatherAtmosphere from '../components/WeatherAtmosphere';
+import Footer from '../components/Footer';
 
 const weatherThemes: Record<string, string> = {
   Clear: 'rgba(2, 16, 43, 1) 0%, rgba(7, 18, 36, 1) 35%, rgba(14, 25, 55, 1) 100%',
