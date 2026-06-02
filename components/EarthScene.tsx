@@ -42,7 +42,7 @@ export default function EarthScene() {
         <directionalLight position={[5, 4, 5]} intensity={1.2} color="#88edff" />
         <directionalLight position={[-4, 2, -4]} intensity={0.6} color="#9f6cff" />
         <Globe />
-        <OrbitControls enablePan={false} enableZoom={false} enableRotate={false} />
+        <OrbitControls {...({ enablePan: false, enableZoom: false, enableRotate: false } as any)} />
       </Canvas>
       <div className="pointer-events-none absolute inset-x-0 bottom-4 mx-auto h-24 w-24 rounded-full bg-cyan-500/10 blur-3xl" />
     </div>

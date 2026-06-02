@@ -2,6 +2,7 @@
 
 import { motion } from 'framer-motion';
 import { useState } from 'react';
+import { WeatherData } from '../types/weather';
 
 interface WeatherSearchProps {
   onSearch: (location: string) => Promise<void>;
@@ -113,25 +114,4 @@ export default function WeatherSearch({ onSearch, loading, error, weather }: Wea
       </div>
     </div>
   );
-}
-
-interface WeatherData {
-  location: string;
-  temperature: number;
-  feelsLike: number;
-  humidity: number;
-  windSpeed: number;
-  condition: string;
-  description: string;
-  aqi: number;
-  uvIndex: number;
-  visibility: number;
-  pressure: number;
-  rainChance: number;
-  sunrise: string;
-  sunset: string;
-  clouds: number;
-  co2: number;
-  pollutionLevel: string;
-  riskIndicator: string;
 }

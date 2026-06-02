@@ -11,6 +11,7 @@ import TravelSuggestions from '../components/TravelSuggestions';
 import VoiceSearch from '../components/VoiceSearch';
 import WeatherAtmosphere from '../components/WeatherAtmosphere';
 import Footer from '../components/Footer';
+import { WeatherData, AIAdvice } from '../types/weather';
 
 const weatherThemes: Record<string, string> = {
   Clear: 'rgba(2, 16, 43, 1) 0%, rgba(7, 18, 36, 1) 35%, rgba(14, 25, 55, 1) 100%',
@@ -92,29 +93,3 @@ export default function Home() {
   );
 }
 
-interface WeatherData {
-  location: string;
-  temperature: number;
-  feelsLike: number;
-  humidity: number;
-  windSpeed: number;
-  condition: string;
-  description: string;
-  aqi: number;
-  uvIndex: number;
-  visibility: number;
-  pressure: number;
-  rainChance: number;
-  sunrise: string;
-  sunset: string;
-  clouds: number;
-  co2: number;
-  pollutionLevel: string;
-  riskIndicator: string;
-}
-
-interface AIAdvice {
-  summary: string;
-  dos: string[];
-  donts: string[];
-}

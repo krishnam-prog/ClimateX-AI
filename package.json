@@ -6,7 +6,7 @@
     "dev": "cross-env NODE_OPTIONS=--max-old-space-size=4096 npm run dev:frontend",
     "dev:frontend": "cross-env NODE_OPTIONS=--max-old-space-size=4096 next dev",
     "dev:backend": "cross-env NODE_OPTIONS=--max-old-space-size=4096 nodemon --watch server --ext ts --exec \"npx ts-node\" server/index.ts",
-    "build": "next build",
+    "build": "cross-env NODE_OPTIONS=--max-old-space-size=4096 next build",
     "start": "next start",
     "lint": "next lint"
   },

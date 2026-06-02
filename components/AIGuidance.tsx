@@ -1,6 +1,7 @@
 'use client';
 
 import { motion } from 'framer-motion';
+import { WeatherData, AIAdvice } from '../types/weather';
 
 interface AIGuidanceProps {
   advice: AIAdvice | null;
@@ -65,16 +66,4 @@ export default function AIGuidance({ advice, weather }: AIGuidanceProps) {
       </div>
     </section>
   );
-}
-
-interface WeatherData {
-  description: string;
-  riskIndicator: string;
-  aqi: number;
-}
-
-interface AIAdvice {
-  summary: string;
-  dos: string[];
-  donts: string[];
 }

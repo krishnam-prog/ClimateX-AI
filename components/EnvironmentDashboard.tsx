@@ -1,6 +1,7 @@
 'use client';
 
 import { motion } from 'framer-motion';
+import { WeatherData } from '../types/weather';
 
 interface EnvironmentDashboardProps {
   weather: WeatherData;
@@ -73,14 +74,4 @@ export default function EnvironmentDashboard({ weather }: EnvironmentDashboardPr
       </div>
     </section>
   );
-}
-
-interface WeatherData {
-  aqi: number;
-  rainChance: number;
-  uvIndex: number;
-  humidity: number;
-  co2: number;
-  pollutionLevel: string;
-  riskIndicator: string;
 }

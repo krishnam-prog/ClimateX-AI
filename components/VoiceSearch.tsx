@@ -30,7 +30,7 @@ export default function VoiceSearch({ onSearch }: VoiceSearchProps) {
     recognition.maxAlternatives = 1;
     setStatus('Listening...');
 
-    recognition.onresult = async (event: SpeechRecognitionEvent) => {
+    recognition.onresult = async (event: any) => {
       const transcript = event.results[0][0].transcript;
       setStatus(`Heard: ${transcript}`);
       const location = transcript.replace(/show weather of|weather of|show weather|for/i, '').trim();

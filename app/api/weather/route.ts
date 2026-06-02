@@ -53,11 +53,11 @@ try {
     const aqi = pollutionData?.list?.[0]?.main?.aqi ? (pollutionData.list[0].main.aqi * 50) : 42;
 
     const forecastRes = await fetch(
-      `https://api.openweathermap.org/data/2.5/onecall?lat=${coord.lat}&lon=${coord.lon}&exclude=minutely,daily,alerts&units=metric&appid=${OPENWEATHER_KEY}`
+      `https://api.openweathermap.org/data/2.5/forecast?lat=${coord.lat}&lon=${coord.lon}&units=metric&cnt=8&appid=${OPENWEATHER_KEY}`
     );
     const forecastData = forecastRes.ok ? await forecastRes.json() : null;
-    const uvIndex = forecastData?.current?.uvi ?? 4;
-    const rainProbability = Math.round((forecastData?.hourly?.[0]?.pop ?? 0) * 100);
+    const uvIndex = 4; // UV index is not available in standard forecast API, using default
+    const rainProbability = Math.round((forecastData?.list?.[0]?.pop ?? 0) * 100);
 
     const advice = buildAdvice(weatherData, aqi, uvIndex);
 

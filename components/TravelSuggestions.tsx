@@ -1,6 +1,7 @@
 'use client';
 
 import { motion } from 'framer-motion';
+import { WeatherData } from '../types/weather';
 
 interface TravelSuggestionsProps {
   weather: WeatherData;
@@ -43,7 +44,6 @@ export default function TravelSuggestions({ weather }: TravelSuggestionsProps) {
         : 'A comfortable climate for outdoor movement and mindful weather choices.',
     },
   ];
-  const isStorm = weather.condition.toLowerCase().includes('rain') || weather.condition.toLowerCase().includes('storm');
   return (
     <section className="rounded-[36px] border border-white/10 bg-white/5 p-6 shadow-neon backdrop-blur-3xl">
       <div className="mb-8 flex flex-col gap-3 sm:flex-row sm:items-end sm:justify-between">
@@ -70,8 +70,4 @@ export default function TravelSuggestions({ weather }: TravelSuggestionsProps) {
       </div>
     </section>
   );
-}
-
-interface WeatherData {
-  condition: string;
 }
